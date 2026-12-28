@@ -3,7 +3,7 @@ services:
     image: 'postgres:18'
     environment:
       - 'POSTGRES_DB=playbooks'
-      - 'POSTGRES_USER=playbooks'
+      - 'POSTGRES_USER=edura'
       - 'POSTGRES_PASSWORD=secret'
     ports:
       - '127.0.0.1:5433:5432'
